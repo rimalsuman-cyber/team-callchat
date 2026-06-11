@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connect Chat</title>
+    <link rel="stylesheet" href="styles.css?v=20260611-chat-1">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Chats">
+        <header class="sidebar-header">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">C</div>
+          <div>
+              <p class="eyebrow">Private messenger</p>
+              <h1>Connect</h1>
+            </div>
+          </div>
+          <div class="app-switcher" aria-label="Connected apps">
+            <button class="team-call-button" id="teamCallButton" type="button" aria-label="Open team call">Team Call</button>
+            <a class="team-chat-button" href="Team-call%26chat.html" aria-label="Open Dinner Order">Dinner Order</a>
+          </div>
+          <button class="icon-button" id="newChatButton" type="button" aria-label="New chat" title="New chat">+</button>
+        </header>
+
+        <label class="search-box" for="searchInput">
+          <span aria-hidden="true"></span>
+          <input id="searchInput" type="search" placeholder="Search people or messages">
+        </label>
+
+        <nav class="filter-tabs" aria-label="Chat filters">
+          <button class="active" type="button" data-filter="all">All</button>
+          <button type="button" data-filter="unread">Unread</button>
+          <button type="button" data-filter="calls">Calls</button>
+        </nav>
+
+        <section class="contact-list" id="contactList" aria-label="Contact list"></section>
+      </aside>
+
+      <section class="chat-panel" aria-label="Conversation">
+        <header class="chat-header">
+          <button class="back-button" id="backButton" type="button" aria-label="Back to chats" title="Back to chats">&lt;</button>
+          <img class="avatar" id="activeAvatar" src="" alt="">
+          <div class="chat-person">
+            <h2 id="activeName">Suman</h2>
+            <p id="activeStatus">online now</p>
+          </div>
+          <div class="header-actions">
+            <a class="action-button" id="voiceCallButton" href="#" aria-label="Voice call" title="Voice call">Call</a>
+            <a class="action-button" id="videoCallButton" href="#" aria-label="Video call" title="Video call">Video</a>
+            <button class="action-button" id="detailsButton" type="button" aria-label="Chat details" title="Chat details">Info</button>
+          </div>
+        </header>
+
+        <div class="chat-body" id="chatBody" aria-live="polite"></div>
+
+        <form class="composer" id="messageForm">
+          <button class="tool-button" type="button" aria-label="Attach file" title="Attach file">+</button>
+          <input id="messageInput" type="text" autocomplete="off" placeholder="Message">
+          <button class="send-button" type="submit" aria-label="Send message" title="Send message">Send</button>
+        </form>
+      </section>
+
+      <aside class="details-panel" id="detailsPanel" aria-label="Contact details">
+        <button class="close-details" id="closeDetailsButton" type="button" aria-label="Close details" title="Close details">x</button>
+        <img class="details-avatar" id="detailsAvatar" src="" alt="">
+        <h2 id="detailsName">Suman</h2>
+        <p id="detailsMeta">Team member</p>
+        <div class="details-actions">
+          <a id="detailsCall" href="#">Call</a>
+          <a id="detailsText" href="#">Text</a>
+        </div>
+        <dl class="profile-list">
+          <div>
+            <dt>Phone</dt>
+            <dd id="detailsPhone"></dd>
+          </div>
+          <div>
+            <dt>Country</dt>
+            <dd id="detailsCountry"></dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd id="detailsStatus"></dd>
+          </div>
+        </dl>
+      </aside>
+
+      <section class="team-call-panel" id="teamCallPanel" aria-label="Team call panel" aria-hidden="true">
+        <div class="team-call-card">
+          <div class="team-call-heading">
+            <div>
+              <p class="eyebrow">Team-call&chat team</p>
+              <h2>Team Call</h2>
+            </div>
+            <button class="close-details" id="closeTeamCallButton" type="button" aria-label="Close team call" title="Close team call">x</button>
+          </div>
+          <p class="team-call-copy">Call or message anyone added in the app.</p>
+          <div class="team-call-list" id="teamCallList"></div>
+          <a class="group-message-button" id="groupMessageButton" href="#">Message Team</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js?v=20260611-chat-1"></script>
+  </body>
+</html>
